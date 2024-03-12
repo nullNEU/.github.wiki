@@ -1,0 +1,7 @@
+- Create a Bitwarden account and get access to the existing Instagram Page.
+- Need a timeline to set what to post on the existing pages 
+- Consistency in all accounts - LinkedIn, Twitter
+- Create all the social media pages as listed in the sheet :- https://neu.campuslabs.com/engage/register
+- Have a specific day in the week to post on all days (once or twice depending on content)(market the content before day! )
+- Update posts on Instagram, Linkedin, Twitter, Teams, Telegram, Mastodon
+- Instagram followers as on 09/15/2023 - 167
