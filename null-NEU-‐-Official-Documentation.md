@@ -2,15 +2,6 @@
 
 null NEU is the student chapter of null - the Open Security Community. We are run by student volunteers and officially recognized by the Khoury College of Computer Sciences. Our community is dedicated to cyber security enthusiasts, offering a platform to connect with like-minded individuals and collaborate. Our mission is to spread security awareness, create a centralized knowledge base for security-related information, and promote advanced security research.
 
-## Current Chapter Advisor
-
-- Cailyn Kelley
-
-## Contact Information
-
-- Organization Website: [null NEU](https://bio.link/null_neu)
-- Email ID: null_NEU@proton.com → null_neu@northeastern.edu
-
 ## Social Media
 
 - Mastodon: [null_NEU](https://ioc.exchange/@null_NEU)
@@ -32,12 +23,6 @@ null NEU is the student chapter of null - the Open Security Community. We are ru
 - **Scheduling Advisor:** Keerthana Thangavelu - thangavelu.k@northeastern.edu
 - **Director of Learning Initiative:** Akshay Bhalerao - bhalerao.ak@northeastern.edu
 - **Treasurer:** Shubham Santosh Upadhyay - upadhyay.shu@northeastern.edu
-
-## Point of Contact
-
-- **Club Advisor:** Cailyn Kelley - c.kelley@northeastern.edu
-- **Assistant Director of Graduate Student Engagement:** David Paquette - d.paquette@northeastern.edu
-- **Chapter Lead:** Sooraj - sooraj@null.community
 
 ## Tools for null NEU
 
