@@ -1,7 +1,5 @@
 This keeps tracks of learning initiatives undertaken by Null NEU.
 
-This is what is happening right now
-
 * Welcome Event
 * Linux 101 Workshop
 * GRC Workshop
