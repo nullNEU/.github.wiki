@@ -2,11 +2,7 @@
 
 Cailyn Kelley
 
-## Contact Information
-
-- [Our website](https://bio.link/null_neu)
-- Drop us [a mail](null_NEU@proton.com)!
-## Point of Contact
+## Points of Contact
 
 - **Club Advisor** 
    
@@ -17,3 +13,15 @@ Cailyn Kelley
 - **Chapter Lead** 
 
   Sooraj sooraj@null.community
+
+## Get in touch
+
+- [Our website](https://bio.link/null_neu)
+- Drop us [a mail](null_NEU@proton.com)!
+
+## Social Media
+
+- [Mastodon](https://ioc.exchange/@null_NEU)
+- [Twitter](https://twitter.com/null_NEU)
+- [Linkedin](https://www.linkedin.com/showcase/null-neu/)
+- [Instagram](https://instagram.com/null.NEU)
