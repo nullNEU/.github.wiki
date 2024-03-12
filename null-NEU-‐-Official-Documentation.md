@@ -2,13 +2,6 @@
 
 null NEU is the student chapter of null - the Open Security Community. We are run by student volunteers and officially recognized by the Khoury College of Computer Sciences. Our community is dedicated to cyber security enthusiasts, offering a platform to connect with like-minded individuals and collaborate. Our mission is to spread security awareness, create a centralized knowledge base for security-related information, and promote advanced security research.
 
-## Social Media
-
-- Mastodon: [null_NEU](https://ioc.exchange/@null_NEU)
-- Twitter: [null_NEU](https://twitter.com/null_NEU)
-- LinkedIn: [null NEU](https://www.linkedin.com/showcase/null-neu/)
-- Instagram: [null NEU](https://instagram.com/null.NEU)
-
 ## Our Commitments
 
 - **Security Awareness:** Spread security awareness and educate on the importance of cyber security.
