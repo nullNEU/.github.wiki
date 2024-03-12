@@ -23,6 +23,10 @@ Posters, Stickers, T-shirts, Hoodie, Club Logo
 
 # Bills
 
+*Add bills here*
+
+# Expense summary
+
 ### Spring 2023 summary
 <!--StartFragment-->
 Event Name | Spent on Date | Amount Spent | Amount Remaining | Bill/ Receipt
