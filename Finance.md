@@ -1,7 +1,7 @@
 # Financial plans
-## Spring 2024
+### Spring 2024
 *To be updated*
-## Spring 2023
+### Spring 2023
 
 **Funding** 
 
