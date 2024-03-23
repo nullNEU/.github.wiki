@@ -53,4 +53,5 @@ Event Name | Spent on Date | Amount Spent | Amount Remaining | Bill/ Receipt
 -- | -- | -- | -- | --
 Google DSC Awareness | 02-01-2024 | 77.65 USD | 167.52 |  
 Social Engg | 02-16-2024 | 97.74 USD | 69.78 |  
+Cyber Threat Intelligence 101 | 03-29-2024 | TBD | TBD |
 <!--EndFragment-->
