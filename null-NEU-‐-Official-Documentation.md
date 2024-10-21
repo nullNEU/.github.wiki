@@ -17,7 +17,6 @@ null NEU is the official student chapter of [null - The Open Security Community]
 - **Director of Learning Initiative:** Devesh Chande
 - **Technical Lead:** Parthiv Menon
 - **Finance Head:** Pratik Mody
-- **Outreach Director:** Salman Wajid
 - **Events Manager:** Sourabh Pawar
 - **Marketing Head:** Swadeep Chalwade
 
@@ -46,7 +45,7 @@ null NEU is the official student chapter of [null - The Open Security Community]
 - Ensures financial transparency and compliance within the chapter.
 - Collaborates with the executive board to ensure funds are used effectively towards achieving our mission.
 
-### Outreach Director (Salman Wajid)
+### Outreach Director 
 - Develops and maintains relationships with external organizations, alumni, and the cybersecurity community.
 - Coordinates outreach activities and collaborative events.
 - Promotes null NEU's mission and initiatives to a broader audience, expanding our community impact.
