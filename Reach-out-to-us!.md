@@ -31,7 +31,7 @@ Connect with our cybersecurity community across platforms:
 [![Mastodon](https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=white)](https://ioc.exchange/@null_NEU)
 
 ### Join Our Community
-- 🎓 **For NEU Students**: Join our [NEU Engage](https://neu.campuslabs.com/engage/) community
+- 🎓 **For NEU Students**: Join our [NEU Engage](https://neu.campuslabs.com/engage/organization/null_neu) community
 - 💬 **Discussion Forum**: Join our [Telegram Group](link-to-telegram)
 - 🤝 **Professional Network**: Follow us on [LinkedIn](https://www.linkedin.com/company/null-neu)
 
