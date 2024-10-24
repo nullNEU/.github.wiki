@@ -1,19 +1,15 @@
 # Financial plans
-### Spring 2024
-*To be updated*
-### Spring 2023
+### Fall 2024
+*Updated as of 10/23/2024*
 
-**Funding** 
+**Funding for the 2024-2025 Academic Year** 
 
-500 USD from Khoury School (+500 USD from Husky Card)
++ 500 USD from Khoury School
++ upto 5000 USD from Graduate Student Government
 
 **Purpose** 
 
-Posters, Stickers, T-shirts, Hoodie, Club Logo
-
-**Expenses in March (expected)**
-
-- Stickers: 100 USD
+Posters, Stickers, T-shirts, Hoodie, Club Logo, Food for events, Technical + Learning infrastructure expenses, digital marketing expenses if any.
 
 - Retractable Banner: 50-100 USD (Approx) website- https://www.retractablebannersonthecheap.com/
 
@@ -22,8 +18,7 @@ Posters, Stickers, T-shirts, Hoodie, Club Logo
 - [Website](https://www.bonfire.com/)
 
 # Bills
-
-*Add bills here*
+Add bills for non-event related expenses here.
 
 # Expense summary
 
