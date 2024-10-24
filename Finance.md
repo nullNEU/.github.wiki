@@ -54,6 +54,7 @@ Event Name | Spent on Date | Amount Spent | Amount Remaining | Bill/ Receipt
 Google DSC Awareness | 02-01-2024 | 77.65 USD | 167.52 |  
 Social Engg | 02-16-2024 | 97.74 USD | 69.78 |  
 Cyber Threat Intelligence 101 | 03-29-2024 | TBD | TBD |
-Cyber Pathways: Navigating full-time careers | 04-12-2024 | * | [receipt-2024-42601-universityhouseofpizza.pdf](https://github.com/user-attachments/files/17499515/receipt-2024-42601-universityhouseofpizza.pdf)
-|
+Cyber Pathways: Navigating full-time careers | 04-12-2024 | 109.06 | * | 
+[receipt-2024-42601-universityhouseofpizza.pdf](https://github.com/user-attachments/files/17499525/receipt-2024-42601-universityhouseofpizza.pdf)
+
 <!--EndFragment-->
