@@ -62,9 +62,8 @@ Cyber Pathways: Navigating full-time careers | 04-12-2024 | 109.06 | * | [receip
 Event Name | Spent on Date | Amount Spent | Amount Remaining | Bill/ Receipt
 -- | -- | -- | -- | --
 null NEU X Boston Security Meetup | 06-20-2024 | 0 | 500 | N/A
-Incident Response frontline tales: lessons from the cyber battlefield | 09-20-2024 | 112.86 | 500 | [receipt-2024-42601-universityhouseofpizza.pdf](https://github.com/user-attachments/files/17499574/receipt-2024-42601-universityhouseofpizza.pdf)
+Incident Response frontline tales: lessons from the cyber battlefield | 09-20-2024 | 112.86 | 500 | [receipt-2024-107425-universityhouseofpizza.pdf](https://github.com/user-attachments/files/17499638/receipt-2024-107425-universityhouseofpizza.pdf)
 null NEU X NU Blockchain: Fortifying your digital assets | 09-27-2024 | 0 | 500 | N/A
-Naomi Brockwell: Guardians of Privacy | 10-04-2024 | 80.81 | 500 | [receipt-2024-42601-universityhouseofpizza.pdf](https://github.com/user-attachments/files/17499595/receipt-2024-42601-universityhouseofpizza.pdf)
-[receipt-2024-124464-universityhouseofpizza.pdf](https://github.com/user-attachments/files/17499611/receipt-2024-124464-universityhouseofpizza.pdf)
-Cyber Career Ascent: Jeremiah Salamon | 10-18-2024 | 109.65 | 390.35 | [receipt-2024-124464-universityhouseofpizza.pdf](https://github.com/user-attachments/files/17499619/receipt-2024-124464-universityhouseofpizza.pdf)
+Naomi Brockwell: Guardians of Privacy | 10-04-2024 | 80.81 | 500 | [receipt-2024-116596-universityhouseofpizza.pdf](https://github.com/user-attachments/files/17499639/receipt-2024-116596-universityhouseofpizza.pdf)
+Cyber Career Ascent: Jeremiah Salamon | 10-18-2024 | 109.65 | 390.35 | [receipt-2024-124464-universityhouseofpizza.pdf](https://github.com/user-attachments/files/17499641/receipt-2024-124464-universityhouseofpizza.pdf)
 <!--EndFragment-->
