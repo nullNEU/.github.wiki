@@ -24,4 +24,5 @@ As of October 26, 2024, our social media presence continues to expand:
 
 Join us in our mission to turn innovative marketing ideas into successful campaigns. Whether you're an experienced marketer or an enthusiastic newcomer, the Design & Marketing place offers the perfect environment to nurture your creativity and develop your skills. Together, we can create impactful marketing strategies that resonate with audiences and drive results.
 
-## Even brilliance dims in silence. Your idea's true potential shines through a masterful pitch.
+##
+**_Even brilliance dims in silence. Your idea's true potential shines through a masterful pitch._**
