@@ -1,0 +1,1 @@
+Even brilliance dims in silence. Your idea's true potential shines through a masterful pitch.
