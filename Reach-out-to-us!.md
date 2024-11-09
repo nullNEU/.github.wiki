@@ -19,7 +19,7 @@
 ## Connect With Us
 
 ### Official Channels
-🌐 [Club Website](https://nullneu.pages.dev)  
+🌐 [Club Website](https://nullneu.org)  
 📧 [Email Us](mailto:null_NEU@proton.com)
 
 ### Social Media
