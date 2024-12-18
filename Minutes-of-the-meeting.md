@@ -124,6 +124,16 @@ Discussion and Action Items -
 * Design the Capture-the-Flag competition and estimate required finances- Parthiv, Devesh, Sooraj
 * Discussed the club merchandise ideas
 
+## Advisor Meeting - Aug 12, 2024
+
+Participants - David, Cailyn, Sooraj, Sourabh
+
+Discussion - 
+* Khoury event planning process and timeline for clubs and organizations
+* Add Sourabh to Khoury communication channels - David
+* Regularly update event details to Khoury event tracker - Sourabh
+* Share event details on communication channel to be featured in weekly advisor report - null Team
+
 ## null E-Board Meeting - Aug 25, 2024
 
 Participants - Sooraj, Sourabh, Pratik, Swadeep, Devesh, Parthiv
@@ -146,3 +156,11 @@ Discussion and Action Items -
    * Complete the recruitment registration form by EOD - Sourabh
    * Release the registration form on Oct 26, 2024
    * Keep registration open until Nov 3, 2024
+
+## Advisor Meeting
+
+Participants - David, Sooraj, Swadeep, Pratik, Sourabh
+
+Discussion - 
+* Steps to plan successful event
+* Checklist and things to consider
