@@ -123,3 +123,26 @@ Discussion and Action Items -
 * Join the Khoury club communication channels and update event details regularly - Sourabh
 * Design the Capture-the-Flag competition and estimate required finances- Parthiv, Devesh, Sooraj
 * Discussed the club merchandise ideas
+
+## null E-Board Meeting - Aug 25, 2024
+
+Participants - Sooraj, Sourabh, Pratik, Swadeep, Devesh, Parthiv
+
+Discussion and Action Items -
+* Fall Fest 2024 table and marketing ideas
+* Create null NEU poster for Fall Fest 2024
+* Add event details on website - Sourabh
+* Logistics of Khoury Orientation on September 7th
+
+## null E-Board Meeting - Oct 25, 2024
+
+Participants - Sooraj, Sourabh, Parthiv, Swadeep
+
+Discussion and Action Items - 
+* Security 101 event to be hosted on 8th Nov
+* Prospective GBBA collaboration
+* Null CTF - Merchandise, Marketing, Prizes, Budget
+* Core Team Recruitment - 
+   * Complete the recruitment registration form by EOD - Sourabh
+   * Release the registration form on Oct 26, 2024
+   * Keep registration open until Nov 3, 2024
