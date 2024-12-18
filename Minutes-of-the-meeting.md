@@ -90,3 +90,36 @@ Should plan to conduct Fun Workshops like Movies, Resume Reviews, CTFs
 Should plan to conduct Workshop during weekdays between 7 PM - 9 PM. WVH would be a preferable place
 
 Anuraag being assigned as official Graphic Designer for null NEU
+
+## null E-Board Meeting - Mar 29, 2024
+
+Participants - Sooraj, Sourabh, Pratik, Swadeep, Devesh, Parthiv
+
+Discussion and Action Items - 
+* NU Blockchain collaboration delayed
+* Plan a Co-Op/Full-time panel event
+* Add program details in the post - Swadeep
+* Update E-Board member details on website - Devesh, Parthiv
+* Follow-up on GSG recognition timeline - Sourabh
+
+## null E-Board Meeting - Jul 14, 2024
+
+Participants - Sooraj, Sourabh, Swadeep, Devesh, Parthiv, Salman
+
+Discussion and Action Items - 
+* Create a regular e-board meeting schedule - Sourabh
+* Regularly update the task board on GitHub
+* Reach out to speakers for Fall semester - Salman, Sooraj
+* Write blogs on Co-Op and Capstone project for website
+* Discussed requirement of null NEU logo rebranding to comply with university guidelines
+
+## null E-Board Meeting - Jul 27, 2024
+
+Participants - Sooraj, Sourabh, Pratik, Swadeep, Devesh, Parthiv
+
+Discussion and Action Items - 
+* Work on content creation and team formation - Swadeep
+* Complete required steps for GSG recognition and funding - Sourabh, Pratik
+* Join the Khoury club communication channels and update event details regularly - Sourabh
+* Design the Capture-the-Flag competition and estimate required finances- Parthiv, Devesh, Sooraj
+* Discussed the club merchandise ideas
